@@ -21,8 +21,8 @@ spec:
       - name: boards-service
         image: 818140567777.dkr.ecr.us-east-1.amazonaws.com/harness_boards_microservice:v5
         ports:
-        - containerPort: 8080
-        - containerPort: 8081
+        - containerPort: 8085
+        - containerPort: 8085
         env:
         - name: TRIGGER_HEALTH_FAILURE
           value: "true"
